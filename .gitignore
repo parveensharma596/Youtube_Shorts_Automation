@@ -1,0 +1,25 @@
+# OAuth secrets & tokens (NEVER commit)
+client_secret*.json
+credentials.json
+token.json
+*.pickle
+.env
+
+# Generated media & temp folders
+temp_jamvanta/
+output_videos/
+jamvanta_clips/
+bg_loops/
+scripts_queue/
+*.mp4
+*.wav
+*.mp3
+*.srt
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
